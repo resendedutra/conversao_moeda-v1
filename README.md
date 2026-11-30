@@ -6,9 +6,9 @@
 <div>
 <br>
 <br>
-Link do repositório no GitHub: 
+Link do repositório no GitHub: https://github.com/resendedutra/conversao_moeda-v1
 <br>
-Link de publicação no GitHub: 
+Link de publicação no GitHub: https://resendedutra.github.io/conversao_moeda-v1/
 <div>
   <h2>Tecnologias e Linguagens</h2>
   <img width="48" height="48" alt="image" src="https://github.com/user-attachments/assets/8d664a3e-fd02-4d16-90de-b78b4954525f" />
